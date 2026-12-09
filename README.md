@@ -3,7 +3,7 @@
     <img src="https://www.codewars.com/users/renandaboit/badges/large" alt="Codewars Badge" />
   </a>
   <br><br>
-  <img src="https://streak-stats.demolab.com/?user=RenanBDaboit&theme=dracula&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=RenanBDaboit&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
   <br><br>
 
 <picture>
